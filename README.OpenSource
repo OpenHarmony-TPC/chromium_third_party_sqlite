@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "sqlite",
+        "License": "blessing",
+        "License File": "LICENSE.md",
+        "Version Number": "7d348fc79216a09b864ff881d8561a6222301666",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/deps/sqlite.git@7d348fc79216a09b864ff881d8561a6222301666",
+        "Description": "第三方软件sqlite，轻量级SQL数据库引擎"
+    }
+]
